@@ -8,7 +8,7 @@ const SHOP = {
   youtube: 'https://youtube.com/@susantmobile',
   channel: '',
 
-  address: 'Near SBI ATM, NH:57, Sangrampur, Bauda, Odisha 762015, India',
+  address: 'Near SBI ATM, NH:57, Sangrampur, Boudh, Odisha 762015, India',
   number: '+91 99379 90013',
   hours: 'Monday – Sunday, 8:00 AM – 8:00 PM'
 };
