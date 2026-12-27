@@ -1,1 +1,14 @@
-const SHOP = {phone:'',whatsapp:'',maps:'',instagram:'',facebook:'',youtube:'',channel:'',address:'',number:'',hours:''};
+const SHOP = {
+  phone: 'tel:+919937990013',
+  whatsapp: 'https://wa.me/919937990013',
+  maps: 'https://maps.app.goo.gl/AwFbqsda5sDWv6z19',
+
+  instagram: 'https://www.instagram.com/susant_mobile_sahajpal/',
+  facebook: 'https://www.facebook.com/share/153KN591KTh/',
+  youtube: 'https://youtube.com/@susantmobile',
+  channel: '',
+
+  address: 'Near SBI ATM, NH:57, Sangrampur, Bauda, Odisha 762015, India',
+  number: '+91 99379 90013',
+  hours: 'Monday – Sunday, 8:00 AM – 8:00 PM'
+};
