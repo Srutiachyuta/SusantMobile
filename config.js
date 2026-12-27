@@ -1,9 +1,9 @@
 const SHOP = {
   phone: 'tel:+919937990013',
-  whatsapp: 'https://wa.me/919937990013',
+  whatsapp: 'https://wa.me/message/AIA5AUS42MCZD1',
   maps: 'https://maps.app.goo.gl/AwFbqsda5sDWv6z19',
 
-  instagram: 'https://www.instagram.com/susant_mobile_sahajpal/',
+  instagram: 'instagram://user?username=susant_mobile_sahajpal',
   facebook: 'https://www.facebook.com/share/153KN591KTh/',
   youtube: 'https://youtube.com/@susantmobile',
   channel: '',
