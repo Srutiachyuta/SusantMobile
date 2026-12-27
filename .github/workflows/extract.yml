@@ -1,4 +1,4 @@
-name: Extract Website ZIP
+name: Move Website Files
 
 on:
   workflow_dispatch:
@@ -7,19 +7,16 @@ permissions:
   contents: write
 
 jobs:
-  extract:
+  setup:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Extract ZIP
+      - name: Move files to root
         run: |
-          unzip -o SUsantmobile.zip
-
-      - name: Commit extracted files
-        run: |
+          cp -a SUsantmobile/. .
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -m "Extract website files" || exit 0
+          git commit -m "Move website files to root" || exit 0
           git push origin main
