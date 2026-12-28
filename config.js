@@ -6,7 +6,7 @@ const SHOP = {
   instagram: 'instagram://user?username=susant_mobile_sahajpal',
   facebook: 'https://www.facebook.com/share/153KN591KTh/',
   youtube: 'https://youtube.com/@susantmobile',
-  channel: '',
+  channel: 'https://whatsapp.com/channel/0029Vb9sKeo0VycMgLRgx53s',
 
   address: 'Near SBI ATM, NH:57, Sangrampur, Boudh, Odisha 762015, India',
   number: '+91 99379 90013',
